@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PIXORA</string>
+    <string name="brand_wordmark">PIXORA</string>
+    <string name="brand_tagline">Your Products, One Tap Away.</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_save_continue">Save &amp; Continue</string>
+    <string name="action_save_changes">Save Changes</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_view_cart">View Cart</string>
+    <string name="action_dismiss">Dismiss notification</string>
+    <string name="cd_pixora_logo">PIXORA app logo</string>
+    <string name="cd_pixora_mark">PIXORA brand mark</string>
+    <string name="cd_share_history">Share history</string>
+    <string name="cd_share_cart">Open share cart</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_add_product">Add product</string>
+    <string name="cd_add_category">Add Category</string>
+    <string name="cd_edit_profile">Edit business profile</string>
+    <string name="cd_pick_profile_photo">Choose profile photo</string>
+    <string name="cd_pick_business_logo">Choose business logo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_1_title">Your Digital Catalogue</string>
+    <string name="onboarding_1_body">Save product photos, names, and colours on your phone. Works 100% offline.</string>
+    <string name="onboarding_1_card_header">Studio Stock</string>
+    <string name="onboarding_1_card_badge">100% Offline</string>
+    <string name="onboarding_1_item_1">Canvas Tote</string>
+    <string name="onboarding_1_item_2">Linen Shirt</string>
+
+    <string name="onboarding_2_title">Select Like a Shop</string>
+    <string name="onboarding_2_body">Browse by category, search instantly, and tap to add products to your share cart.</string>
+    <string name="onboarding_2_search_hint">Search bags, shoes…</string>
+    <string name="onboarding_2_chip_all">All</string>
+    <string name="onboarding_2_chip_bags">Bags</string>
+    <string name="onboarding_2_chip_footwear">Footwear</string>
+    <string name="onboarding_2_item_1">Leather Satchel</string>
+    <string name="onboarding_2_item_2">Suede Loafers</string>
+    <string name="onboarding_2_cart_pill">2 items in share cart</string>
+
+    <string name="onboarding_3_title">Share in One Tap</string>
+    <string name="onboarding_3_body">Send multiple product photos directly to customers via WhatsApp, Telegram, or Email.</string>
+    <string name="onboarding_3_card_title">3 Photos Ready</string>
+    <string name="onboarding_3_card_subtitle">High-res catalogue bundle</string>
+    <string name="onboarding_3_channel_whatsapp">WhatsApp</string>
+    <string name="onboarding_3_channel_telegram">Telegram</string>
+    <string name="onboarding_3_channel_email">Email</string>
+
+    <!-- Profile Setup -->
+    <string name="profile_setup_title">Set Up Your Profile</string>
+    <string name="profile_edit_title">Edit Business Profile</string>
+    <string name="profile_setup_subtitle">Personalize your catalogue. All details stay 100% offline on your device.</string>
+    <string name="profile_photo_label">Profile Photo</string>
+    <string name="business_logo_label">Business Logo</string>
+    <string name="your_name_label">Your Name</string>
+    <string name="your_name_placeholder">Enter your name</string>
+    <string name="business_name_label">Business Name</string>
+    <string name="business_name_placeholder">Enter your business name</string>
+    <string name="profile_privacy_note">Stored locally on your phone. No account required.</string>
+    <string name="profile_default_owner">Your Name</string>
+    <string name="profile_default_business">My Catalogue</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good Morning</string>
+    <string name="home_greeting_afternoon">Good Afternoon</string>
+    <string name="home_greeting_evening">Good Evening</string>
+    <string name="home_greeting_night">Good Night</string>
+    <string name="home_welcome_subtitle">Ready to share your catalogue?</string>
+    <string name="home_badge_offline">100% Offline</string>
+    <string name="home_search_placeholder">Search by product name or colour…</string>
+    <string name="home_chip_all">All Products</string>
+    <string name="home_empty_title">Your catalogue is ready</string>
+    <string name="home_empty_body">Add product photos, names, and colours to build your offline catalogue and share in one tap.</string>
+    <string name="home_add_product_cta">Add Product</string>
+    <string name="home_no_matches_title">No matching products</string>
+    <string name="home_no_matches_body">Try another product name or colour, or reset your active category filter.</string>
+    <string name="home_reset_filters">Reset Filters</string>
+    <string name="product_add_to_cart">Add to Cart</string>
+    <string name="product_in_cart">In Cart ✓</string>
+    <string name="product_remove_from_cart">Remove from Cart</string>
+    <string name="product_colour_label">Colour: %1$s</string>
+    <string name="product_details_title">Product Details</string>
+    <string name="product_not_found_title">Product not found</string>
+    <string name="product_not_found_body">This product may have been deleted from your offline catalogue.</string>
+    <string name="product_delete_action">Delete Product</string>
+    <string name="product_delete_dialog_title">Delete Product?</string>
+    <string name="product_delete_dialog_body">This will permanently remove \"%1$s\" and its saved offline photo from your catalogue and share cart.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="cd_favorite_add">Add to favorites</string>
+    <string name="cd_favorite_remove">Remove from favorites</string>
+    <string name="cd_edit_product">Edit product</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_product_photo">Photo of %1$s in %2$s</string>
+
+    <!-- Categories -->
+    <string name="categories_title">Categories</string>
+    <string name="categories_empty_title">Organize your products</string>
+    <string name="categories_empty_body">Group products into categories like collections or lines for instant filtering and sharing.</string>
+    <string name="categories_no_category">No Category</string>
+    <string name="categories_add_cta">Add Category</string>
+    <string name="categories_search_placeholder">Search categories…</string>
+    <string name="categories_no_matches_title">No matching categories</string>
+    <string name="categories_no_matches_body">Try another name or create a new category.</string>
+    <string name="categories_action_rename">Rename</string>
+    <string name="categories_action_delete">Delete</string>
+    <string name="categories_dialog_add_title">New Category</string>
+    <string name="categories_dialog_rename_title">Rename Category</string>
+    <string name="categories_dialog_name_label">Category Name</string>
+    <string name="categories_dialog_name_placeholder">Enter category name</string>
+    <string name="categories_dialog_save">Save</string>
+    <string name="categories_dialog_create">Create</string>
+    <string name="categories_dialog_delete_title">Delete Category?</string>
+    <string name="categories_dialog_delete_body">Deleting this category will not delete its products. They will be moved to No Category.</string>
+    <string name="categories_product_count_one">1 product</string>
+    <string name="categories_product_count_many">%1$d products</string>
+
+    <!-- Add / Edit Product -->
+    <string name="add_product_title">Add Product</string>
+    <string name="edit_product_title">Edit Product</string>
+    <string name="add_product_select_image">Select Product Image</string>
+    <string name="add_product_image_helper">Change Image or Remove anytime after picking</string>
+    <string name="add_product_change_image">Change Image</string>
+    <string name="add_product_remove_image">Remove Image</string>
+    <string name="add_product_name_label">Product Name *</string>
+    <string name="add_product_name_placeholder">Enter product name</string>
+    <string name="add_product_color_label">Colour Name *</string>
+    <string name="add_product_color_placeholder">Enter colour name</string>
+    <string name="add_product_category_label">Category (Optional)</string>
+    <string name="add_product_new_category">+ New Category</string>
+    <string name="add_product_save_cta">Save Product</string>
+    <string name="add_product_update_cta">Update Product</string>
+    <string name="add_product_saving">Saving…</string>
+    <string name="add_product_error_image_required">Please select a product image.</string>
+    <string name="add_product_error_name_required">Product name is required.</string>
+    <string name="add_product_error_color_required">Colour name is required.</string>
+    <string name="cd_selected_product_preview">Selected product image preview</string>
+
+    <!-- Photo Access Recovery Sheet -->
+    <string name="photo_access_sheet_title">Photo Access Needed</string>
+    <string name="photo_access_sheet_body">PIXORA could not open your gallery right now. Try selecting a photo using the system file chooser or enable Photo access in Settings. Everything stays 100% offline.</string>
+    <string name="photo_access_open_settings">Open Settings</string>
+    <string name="photo_access_try_picker">Try Again</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty_title">No Favorites Yet</string>
+    <string name="favorites_empty_body">Tap the heart on your best-selling products to keep them one tap away for quick sharing.</string>
+    <string name="favorites_browse_cta">Browse Catalogue</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_local_offline_profile">Local Offline Profile</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_sound_effects_title">Sound Effects</string>
+    <string name="settings_sound_effects_subtitle">Subtle audio feedback for cart, save, and share actions</string>
+    <string name="settings_section_catalogue_data">Catalogue &amp; Data</string>
+    <string name="settings_manage_categories">Manage Categories</string>
+    <string name="settings_backup_restore">Backup &amp; Restore</string>
+    <string name="settings_share_history">Share History</string>
+    <string name="settings_storage_usage">Storage Usage</string>
+    <string name="settings_clear_share_history">Clear Share History</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_privacy_info">Privacy Information</string>
+    <string name="settings_privacy_desc">100% Offline — Your photos stay on your device</string>
+    <string name="settings_app_version">App Version</string>
+    <string name="settings_version_value">1.0</string>
+
+    <!-- Shopping Cart -->
+    <string name="cart_title">Cart (%1$d Selected)</string>
+    <string name="cart_select_all">Select All</string>
+    <string name="cart_deselect_all">Deselect All</string>
+    <string name="cart_items_selected_summary">%1$d of %2$d selected</string>
+    <string name="cart_continue_browsing">Continue Browsing</string>
+    <string name="cart_share_images">Share Images (%1$d)</string>
+    <string name="cart_empty_title">Your share cart is empty</string>
+    <string name="cart_empty_body">Add products from your catalogue to review and share multiple photos in one tap.</string>
+    <string name="cart_clear_dialog_title">Clear Cart?</string>
+    <string name="cart_clear_dialog_body">Clear all items from your cart? Your saved products will remain safe in your catalogue.</string>
+    <string name="cart_clear_confirm">Clear Cart</string>
+    <string name="cd_clear_cart">Clear all items from cart</string>
+    <string name="cd_remove_from_cart">Remove %1$s from cart</string>
+    <string name="cd_select_cart_item">Select %1$s for sharing</string>
+
+    <!-- Ready to Share -->
+    <string name="ready_to_share_title">Ready to Share</string>
+    <string name="ready_to_share_images_count_one">1 Image Selected • Original Quality</string>
+    <string name="ready_to_share_images_count_many">%1$d Images Selected • Original Quality</string>
+    <string name="ready_to_share_customer_title">Customer Details (Optional)</string>
+    <string name="ready_to_share_customer_helper">Saved locally to your share history only.</string>
+    <string name="ready_to_share_customer_name_label">Customer Name (Optional)</string>
+    <string name="ready_to_share_customer_name_placeholder">Enter customer name</string>
+    <string name="ready_to_share_customer_phone_label">Phone Number (Optional)</string>
+    <string name="ready_to_share_customer_phone_placeholder">Enter phone number</string>
+    <string name="ready_to_share_info_note">Choose WhatsApp, Telegram, Gmail, or any app on the next step.</string>
+    <string name="ready_to_share_cta">Share via Apps</string>
+    <string name="ready_to_share_preparing">Preparing Images…</string>
+    <string name="ready_to_share_chooser_title">Share Product Images</string>
+    <string name="ready_to_share_empty_title">No products selected</string>
+    <string name="ready_to_share_empty_body">Go back to your cart and select at least one product to share.</string>
+    <string name="ready_to_share_back_to_cart">Back to Cart</string>
+    <string name="cd_offline_privacy_shield">100% offline privacy info</string>
+    <string name="toast_offline_privacy_info">100% offline — images share directly from your device</string>
+    <string name="error_share_empty">Select at least one product to share.</string>
+    <string name="error_share_missing_files">Some product images are missing or unreadable. Please verify your catalogue.</string>
+    <string name="error_share_uri_failed">Could not prepare product images for sharing. Please try again.</string>
+    <string name="error_share_no_app">No compatible sharing app found</string>
+
+    <!-- Share History -->
+    <string name="share_history_title">Share History</string>
+    <string name="share_history_status_initiated">Share Initiated</string>
+    <string name="share_history_unnamed_customer">Unnamed Customer</string>
+    <string name="share_history_via_destination">via %1$s</string>
+    <string name="share_history_empty_title">No Share History Yet</string>
+    <string name="share_history_empty_body">When you share product photos with customers, a local record of each bundle will appear here.</string>
+    <string name="share_history_clear_dialog_title">Clear Share History?</string>
+    <string name="share_history_clear_dialog_body">This will remove all locally saved share records from this device. Your catalogue products will remain untouched.</string>
+    <string name="share_history_clear_confirm">Clear History</string>
+    <string name="cd_clear_share_history">Clear share history</string>
+
+    <!-- Backup & Restore (AES-256 Encrypted .pxb) -->
+    <string name="backup_title">Backup &amp; Restore</string>
+    <string name="backup_status_title">AES-256 Encrypted Offline Backup</string>
+    <string name="backup_last_created">Last backup: %1$s • %2$s</string>
+    <string name="backup_never_created">No backup created yet</string>
+    <string name="backup_pill_products_one">1 Product</string>
+    <string name="backup_pill_products_many">%1$d Products</string>
+    <string name="backup_pill_categories_one">1 Category</string>
+    <string name="backup_pill_categories_many">%1$d Categories</string>
+    <string name="backup_pill_aes_protected">AES-256 Protected</string>
+    <string name="backup_export_card_title">Export Encrypted Backup</string>
+    <string name="backup_export_card_body">Save a password-protected .pxb copy of your products, categories, profile, and photos to your phone storage.</string>
+    <string name="backup_export_cta">Create Backup (.pxb)</string>
+    <string name="backup_restore_card_title">Restore from File</string>
+    <string name="backup_restore_card_body">Select a previously saved PIXORA encrypted backup file (.pxb) to restore your catalogue offline.</string>
+    <string name="backup_restore_cta">Select .pxb File</string>
+    <string name="backup_footer_privacy">Encrypted .pxb backups are saved as files on your device. You control where to store or copy them.</string>
+
+    <!-- Backup Modals -->
+    <string name="backup_encrypt_modal_title">Encrypt Backup File</string>
+    <string name="backup_create_password_label">Create Password</string>
+    <string name="backup_create_password_placeholder">At least 6 characters</string>
+    <string name="backup_confirm_password_label">Confirm Password</string>
+    <string name="backup_confirm_password_placeholder">Re-enter password</string>
+    <string name="backup_password_warning">Remember this password. PIXORA works 100% offline, so lost passwords cannot be recovered.</string>
+    <string name="backup_encrypt_export_cta">Encrypt &amp; Export</string>
+    <string name="backup_error_password_short">Password must be at least 6 characters.</string>
+    <string name="backup_error_password_mismatch">Passwords do not match.</string>
+    <string name="backup_error_password_required">Please enter your backup password.</string>
+
+    <string name="backup_restore_modal_title">Restore This Backup?</string>
+    <string name="backup_aes_encrypted_pill">AES-256 Encrypted</string>
+    <string name="backup_enter_password_label">Enter Backup Password</string>
+    <string name="backup_enter_password_placeholder">Enter password used during export</string>
+    <string name="backup_restore_warning">Restoring will replace your current local catalogue and cart items with this backup.</string>
+    <string name="backup_decrypt_restore_cta">Decrypt &amp; Restore</string>
+
+    <string name="backup_progress_export_title">Encrypting Your Backup…</string>
+    <string name="backup_progress_restore_title">Restoring Your Catalogue…</string>
+    <string name="backup_progress_offline_note">Please keep PIXORA open. Everything is being processed offline.</string>
+
+    <string name="backup_success_restore_title">Catalogue Restored!</string>
+    <string name="backup_success_restore_subtitle">Your products, categories, and photos are ready to use offline.</string>
+    <string name="backup_success_export_title">Encrypted Backup Saved!</string>
+    <string name="backup_success_export_subtitle">Your AES-256 encrypted .pxb backup file has been saved locally.</string>
+    <string name="backup_stat_products">Products</string>
+    <string name="backup_stat_categories">Categories</string>
+    <string name="backup_stat_photos">Photos</string>
+    <string name="backup_go_to_catalogue">Go to Catalogue</string>
+    <string name="action_done">Done</string>
+
+    <string name="cd_toggle_password_visibility">Toggle password visibility</string>
+    <string name="backup_error_invalid_extension">Please select a valid PIXORA .pxb backup file.</string>
+    <string name="backup_error_invalid_header">This file is not a valid PIXORA encrypted backup (.pxb).</string>
+    <string name="backup_error_wrong_password">Incorrect password or corrupted backup file</string>
+    <string name="backup_error_invalid_manifest">Backup archive is damaged or incompatible.</string>
+    <string name="backup_error_storage_io">Could not complete backup operation. Check available device storage and try again.</string>
+
+    <!-- Toasts -->
+    <string name="toast_profile_saved">Profile saved locally</string>
+    <string name="toast_photo_updated">Photo saved offline</string>
+    <string name="toast_photo_error">Couldn’t load image. Try again.</string>
+    <string name="toast_theme_updated">Theme updated to %1$s</string>
+    <string name="toast_history_cleared">Share history cleared</string>
+    <string name="toast_history_restored">Share history restored</string>
+    <string name="toast_history_empty">No shared bundles recorded yet</string>
+    <string name="toast_cart_empty">Share cart is empty — add products to share</string>
+    <string name="toast_cart_cleared">Share cart cleared</string>
+    <string name="toast_added_to_cart">Added to Cart</string>
+    <string name="toast_removed_from_cart">Removed from cart</string>
+    <string name="toast_removed_from_favorites">Removed from favorites</string>
+    <string name="toast_product_deleted">Product deleted</string>
+    <string name="toast_product_saved">Product saved to catalogue</string>
+    <string name="toast_product_updated">Product updated</string>
+    <string name="toast_category_created">Category \"%1$s\" created</string>
+    <string name="toast_category_renamed">Category renamed to \"%1$s\"</string>
+    <string name="toast_category_deleted">Category deleted — products moved to No Category</string>
+
+    <!-- Storage Manager -->
+    <string name="storage_manager_title">Storage Manager</string>
+    <string name="storage_manager_total_label">Total Offline Storage</string>
+    <string name="storage_manager_breakdown_title">Storage by Category</string>
+    <string name="storage_manager_app_data_label">Profile &amp; App Data</string>
+    <string name="storage_manager_app_data_subtitle">Profile photos, logos &amp; share cache</string>
+    <string name="storage_manager_tap_hint">Tap any slice or category to inspect its offline footprint</string>
+    <string name="storage_manager_empty_title">No offline files stored yet</string>
+    <string name="storage_manager_empty_body">Add product photos or a business profile photo to inspect offline storage by category.</string>
+
+    <!-- Universal Delete Warning Dialogs -->
+    <string name="action_remove">Remove</string>
+    <string name="action_clear">Clear</string>
+    <string name="delete_warning_product_title">Delete \'%1$s\'?</string>
+    <string name="delete_warning_product_body">Delete \'%1$s\'? This will permanently remove the product and its photo from your device and cart.</string>
+    <string name="delete_warning_category_title">Delete \'%1$s\'?</string>
+    <string name="delete_warning_category_body">Delete \'%1$s\'? Products in this category will not be deleted and will move to No Category.</string>
+    <string name="delete_warning_cart_item_title">Remove Item?</string>
+    <string name="delete_warning_cart_item_body">Remove \'%1$s\' from your cart?</string>
+    <string name="delete_warning_clear_cart_title">Clear Cart?</string>
+    <string name="delete_warning_clear_cart_body">Clear all items from your cart?</string>
+    <string name="delete_warning_clear_history_title">Clear Share History?</string>
+    <string name="delete_warning_clear_history_body">Clear all local share history records? This cannot be undone.</string>
+    <string name="delete_warning_remove_photo_title">Remove Photo?</string>
+    <string name="delete_warning_remove_photo_body">Remove this selected photo?</string>
+    <string name="cd_remove_photo">Remove photo</string>
+
+    <!-- Developer Info Card (Settings About Section) -->
+    <string name="developer_badge_label">DEVELOPER</string>
+    <string name="developer_name">Boobesh J</string>
+    <string name="developer_role">AI &amp; DS Engineer</string>
+    <string name="developer_github_label">GitHub</string>
+    <string name="developer_linktree_label">LinkTree</string>
+    <string name="cd_developer_github">Open Boobesh J on GitHub</string>
+    <string name="cd_developer_linktree">Open Boobesh J on LinkTree</string>
+    <string name="error_no_browser_found">No browser app found to open link</string>
+</resources>

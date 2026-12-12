@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIXORA — Categories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#2563EB',
+        'brand-violet': '#7C3AED',
+        'brand-navy': '#0B1120',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#712EDD',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8B4EF7',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#141937',
+        'light-surface': '#FBF8FF',
+        'light-surface-dim': '#D3D8FF',
+        'light-surface-bright': '#FBF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FF',
+        'light-surface-container': '#ECECFF',
+        'light-surface-container-high': '#E5E6FF',
+        'light-surface-container-highest': '#DEE1FF',
+        'light-on-surface': '#141937',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#292E4D',
+        'light-inverse-on-surface': '#F0EFFF',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#93C5FD',
+        'dark-on-primary': '#0B1120',
+        'dark-primary-container': '#3B82F6',
+        'dark-on-primary-container': '#F8FAFC',
+        'dark-secondary': '#C4B5FD',
+        'dark-on-secondary': '#0B1120',
+        'dark-secondary-container': '#8B5CF6',
+        'dark-on-secondary-container': '#F8FAFC',
+        'dark-tertiary': '#FDBA74',
+        'dark-on-tertiary': '#431407',
+        'dark-tertiary-container': '#9A3412',
+        'dark-on-tertiary-container': '#FFEDD5',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#070B16',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#162032',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#263349',
+        'dark-surface-container-highest': '#334155',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#1E293B',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2A374C',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#3B82F6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+        'loading-indicator': '1400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'loading-indicator': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'loading-indicator': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface antialiased">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-20 bg-dark-surface/95 backdrop-blur-md border-b border-dark-outline-variant/40 px-gutter-md py-gutter-sm flex items-center justify-between min-h-16">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">sell</span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface">Categories</h1>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs">
+        <!-- Search Icon Button -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search categories" class="inline-flex items-center justify-center rounded-full w-12 h-12 bg-dark-surface-container-low border border-dark-outline-variant/40 text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </button>
+
+        <!-- Cart Icon Button with Glowing Badge -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open share cart with 3 items" class="relative inline-flex items-center justify-center rounded-full w-12 h-12 bg-dark-surface-container-low border border-dark-outline-variant/40 text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+          <span data-design-text-token="label-sm" class="absolute top-1 right-1 min-w-5 h-5 px-gutter-xs rounded-full bg-gradient-to-r from-brand-blue to-brand-violet text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums shadow-md shadow-brand-violet/40">3</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content: Vertical list of soft rounded category cards -->
+    <main class="flex-1 px-gutter-md pt-gutter-md pb-36">
+      <section aria-label="Product categories" class="flex flex-col gap-gutter-sm">
+        <!-- Category 1: Aqua XL -->
+        <article class="relative rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-lg bg-dark-surface-container-high flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">water_drop</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Aqua XL</h2>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant tabular-nums">12 products</span>
+            </div>
+          </div>
+
+          <button type="button" aria-label="More options for Aqua XL" class="overflow-btn inline-flex items-center justify-center rounded-full w-10 h-10 text-dark-on-surface-variant hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+
+        <!-- Category 2: I-Pears -->
+        <article class="relative rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-lg bg-dark-surface-container-highest flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">category</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">I-Pears</h2>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant tabular-nums">8 products</span>
+            </div>
+          </div>
+
+          <button type="button" aria-label="More options for I-Pears" class="overflow-btn inline-flex items-center justify-center rounded-full w-10 h-10 text-dark-on-surface-variant hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+
+        <!-- Category 3: Aqua Queen -->
+        <article class="relative rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-lg bg-dark-surface-container-high flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">workspace_premium</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Aqua Queen</h2>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant tabular-nums">6 products</span>
+            </div>
+          </div>
+
+          <button type="button" aria-label="More options for Aqua Queen" class="overflow-btn inline-flex items-center justify-center rounded-full w-10 h-10 text-dark-on-surface-variant hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+
+        <!-- Category 4: Water Lily -->
+        <article class="relative rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-lg bg-dark-surface-container-highest flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">spa</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Water Lily</h2>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant tabular-nums">5 products</span>
+            </div>
+          </div>
+
+          <button type="button" aria-label="More options for Water Lily" class="overflow-btn inline-flex items-center justify-center rounded-full w-10 h-10 text-dark-on-surface-variant hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+
+        <!-- Category 5: Aqua Touch -->
+        <article class="relative rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-lg bg-dark-surface-container-high flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">touch_app</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Aqua Touch</h2>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant tabular-nums">4 products</span>
+            </div>
+          </div>
+
+          <button type="button" aria-label="More options for Aqua Touch" class="overflow-btn inline-flex items-center justify-center rounded-full w-10 h-10 text-dark-on-surface-variant hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+
+        <!-- Category 6: No Category -->
+        <article class="relative rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-lg bg-dark-surface-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant" aria-hidden="true">folder_off</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">No Category</h2>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant tabular-nums">2 products</span>
+            </div>
+          </div>
+
+          <button type="button" aria-label="More options for No Category" class="overflow-btn inline-flex items-center justify-center rounded-full w-10 h-10 text-dark-on-surface-variant hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+      </section>
+    </main>
+
+    <!-- Extended Floating Action Button (FAB) -->
+    <div class="fixed bottom-20 right-gutter-md z-30 max-w-md">
+      <button data-component-id="fab-extended" data-component-type="fab" data-component-variant="extended" type="button" aria-label="Add Category" class="inline-flex items-center justify-center gap-gutter-xs rounded-2xl bg-gradient-to-r from-brand-blue to-brand-violet text-light-on-primary px-gutter-md py-gutter-md shadow-xl shadow-brand-violet/40 font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">Add Category</span>
+      </button>
+    </div>
+
+    <!-- Bottom Navigation Bar (4 items: Home, Categories active, Favorites, Settings) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-20 max-w-md mx-auto bg-dark-surface-container-lowest/95 backdrop-blur-md border-t border-dark-outline-variant/50 px-gutter-sm py-gutter-xs grid grid-cols-4 items-center">
+      <button type="button" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+        <span class="inline-flex items-center justify-center w-14 h-7 rounded-full">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </button>
+
+      <button type="button" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-primary" aria-current="page">
+        <span class="inline-flex items-center justify-center w-14 h-7 rounded-full bg-gradient-to-r from-brand-blue/25 to-brand-violet/25 border border-brand-blue/30">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">category</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Categories</span>
+      </button>
+
+      <button type="button" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+        <span class="inline-flex items-center justify-center w-14 h-7 rounded-full">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Favorites</span>
+      </button>
+
+      <button type="button" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+        <span class="inline-flex items-center justify-center w-14 h-7 rounded-full">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+      </button>
+    </nav>
+  </div>
+
+
+</body></html>

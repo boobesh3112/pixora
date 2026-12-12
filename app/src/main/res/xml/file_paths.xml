@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="pixora_images" path="pixora_images/" />
+    <files-path name="pixora_thumbs" path="pixora_thumbs/" />
+    <files-path name="profile_images" path="profile/" />
+    <cache-path name="share_cache" path="shares/" />
+</paths>

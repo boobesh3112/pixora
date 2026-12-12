@@ -1,0 +1,8 @@
+{
+  "name": "PIXORA",
+  "description": "100% offline product catalogue and multi-image sharing utility for merchants and creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
